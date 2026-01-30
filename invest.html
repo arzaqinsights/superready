@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta name="viewport" content="width=device-width, initial-scale=0.8">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+       <link rel="stylesheet" href="./css/bootstrap.min.css">
+       <link rel="stylesheet" href="./css/style.css">
+       <link rel="stylesheet" href="./css/responsive.css">
+       <link rel="stylesheet" href="./css/animation.css">
+      <title>Super Ready -- Vehicle Rental Services</title>
+</head>
+<body id="main">
+      <!-- PRELOADER START-->
+      
+      <div class="preloader">
+            <h5 class="slideRight">SUPER</h5>
+            <h5 class="slideLeft">READY</h5>
+      </div>
+      <a class="sticky-btn container" href="#"><img src="assets/images/icon/download.png" alt=""></a>
+      
+      <!-- PRELOADER  END-->
+      
+      <!-- NAVBAR START -->
+      
+      <div id="navbar" class="navbar container-fluid">
+            <nav class="container">
+                  <!-- NAVLOGO START -->
+                  <div class="nav-logo">
+                        <a href="#">
+                              <img src="assets/images/logo/logo.png" alt="">
+                        </a>
+                  </div>
+                  <!-- NAVLOGO END -->
+                  <!-- NAVLINK START -->
+                  <div class="nav-link">
+                        <a href="index.html">HOME</a>
+                        <a href="#">INVEST</a>
+                        <a href="vehicles.html">VEHICLES</a>
+                        <a href="contact.html">CONTACT</a>
+                           <a href="career.html">CAREER </a>
+                        <a href="privacy-policy.html">PRIVACY</a>
+                  </div>
+                  <!-- NAVLINK END -->
+                  <!-- HAMBURGER START-->
+                  <label class="hamburger">
+                    <input id="hamburger" type="checkbox">
+                     <svg viewBox="0 0 32 32">
+                       <path class="line line-top-bottom" d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"></path>
+                        <path class="line" d="M7 16 27 16"></path>
+                    </svg>
+                  </label>
+                  <!-- HAMBURGER END-->
+            </nav>
+      </div>
+      
+      <!-- NAVBAR END -->
+      
+      <!-- HERO SECTION START-->
+      
+      <section class="container-fluid hero-section">
+            <div class="container">
+                  <div class="row">
+                        <div class="hero-content col-sm-12 col-lg-6">
+                              <h1>WELCOME TO SUPER READY</h1>
+                              <h2>Partner with<span> Fastest Growing Company</span></h2>
+                              <p>Invest in Super Ready and be part of the future of mobility. Enjoy high returns, legal safety, and transparent processes.</p>
+                              <a class="p-2 px-3" href="#">START INVESTING</a>
+                              
+                        </div>
+                        <div class="hero-img col-sm-12 col-lg-6 px-0">
+                              <img src="assets/images/hero-img/invest-bg.jpg" alt="">
+                              
+                        </div>
+                  </div>
+            </div>
+      </section>
+      <!-- HERO SECTION END-->
+      
+      <!-- Why Invest Section -->
+      
+      <div class="why-invest container-fluid">
+            <section class=" container">
+  <div class="row">
+    <div class="col-lg-6">
+      <h2>Why Invest in <span>Super Ready?</span></h2>
+      <ul>
+        <li><strong>Huge Market:</strong> India’s cab market is over ₹50,000 Cr and growing rapidly.</li>
+        <li><strong>Multiple Revenue Streams:</strong> Daily rentals, B2B tie-ups, and subscriptions.</li>
+        <li><strong>Fast Expansion:</strong> Scaling to 20+ cities by 2026.</li>
+        <li><strong>Transparent & Legal:</strong> Investor dashboard, monthly reports, and registered agreements.</li>
+      </ul>
+      <img class="mt-3" src="assets/images/hero-img/investment.jpg" alt="">
+    </div>
+    <div class="invest-img col-lg-6">
+          <img src="assets/images/hero-img/invest.jpg" alt="">
+    </div>
+  </div>
+</section>
+      </div>
+      
+      <!-- Estimate Calculator Section -->
+      
+      <div class="container-fluid ">
+ <section class=" container">
+  <div class="row ">
+    <div class="col-lg-6 estimate-calculator">
+      <h2>Investment Return Estimator</h2>
+         <p>
+        Curious about how much you can earn? Use our smart Investment Return Estimator to get a quick preview of your potential annual returns.
+        Just enter the amount and choose duration — we’ll handle the math.
+      </p>
+      <ul>
+        <li>₹1 Lakh – ₹50 Lakhs: 24% per Year</li>
+        <li>₹50 Lakhs – ₹1 Crore: 18% per Year</li>
+        <li>Above ₹1 Crore: 12% per Year</li>
+      </ul>
+      <label class="mt-2">Enter Investment Amount (₹):</label>
+      <input type="number" id="investmentAmount" placeholder="e.g. 100000">
+      <label>Select Duration (Years):</label>
+      <select id="investmentYears">
+        <option value="1">1 Year</option>
+        <option value="2">2 Years</option>
+        <option value="3">3 Years</option>
+        <option value="4">4 Years</option>
+        <option value="5">5 Years</option>
+      </select>
+       <div id="estimateResult" class="result-box"></div>
+      <button class="default-btn-light" onclick="calculateReturn()">GET ESTIMATE</button>
+     
+    </div>
+    <div class="col-lg-6 investor-form">
+      <h2>Become an Investor</h2>
+      
+      <form action="https://formspree.io/f/meogenpq"
+  method="POST"
+  enctype="multipart/form-data">
+        <input name="name" type="text" placeholder="Full Name" required>
+        <input name="email" type="email" placeholder="Email Address" required>
+        <input name="mobile" type="tel" placeholder="Phone Number" required>
+        <input name="amount" type="number" placeholder="Investment Amount (₹)" required>
+        <input name="account" type="number" placeholder="Account Number" required>
+         <input name="IFSC" type="text" placeholder="IFSC Code" required>
+        <input name="address" type="text" placeholder="Address">
+        <label>Select Duration (Years)</label>
+        <select name="years" id="investmentYears">
+        <option value="1">1 Year</option>
+        <option value="2">2 Years</option>
+        <option value="3">3 Years</option>
+        <option value="4">4 Years</option>
+        <option value="5">5 Years</option>
+        </select>
+        <button class="default-btn" type="submit">BECOME INVESTER</button>
+        <div id="result"></div>
+      </form>
+    </div>
+  </div>
+</section>
+      </div>
+      
+    
+  <!-- ABOUT US SECTION START-->
+
+            <section class=" about container-fluid contact-section">
+  <div class="container">
+    <div class="row">
+      <!-- Contact Form -->
+       <div class="about-form col-lg-6">
+        <h2 class="form-heading">Get in Touch</h2>
+        <form class="contact-form" action="https://formspree.io/f/meogenpq"
+  method="POST"
+  enctype="multipart/form-data">
+            <label>Name</label>
+            <input type="text"name="name" placeholder="Your Name" required>
+            <label>Email</label>
+            <input type="email"name="email" placeholder="you@example.com" required>
+            <label>Message</label>
+            <textarea rows="4"name="massage" placeholder="Write your message..." required></textarea>
+          <button type="submit">Send Message</button>
+          
+        </form>
+      </div>
+
+
+      <!-- About Content -->
+      <div class=" about-content col-lg-6">
+        <h2 class="about-heading">About Super Ready</h2>
+        <p class="about-text">
+          Super Ready is your trusted travel partner offering fast, safe, and reliable rides across the city. Whether you're commuting to work or planning a weekend getaway, our fleet and professional drivers are always ready to serve. With a user-friendly app, flexible booking options, and 24/7 support — we make sure your journey is smooth, secure, and super-ready.
+        </p>
+        <p class="about-text">Selecting the greatest taxi booking apps in India is tough, which may vary from town to town.</p>
+        <ul>
+              <li class="about-text">Allow users to book taxis conveniently through a mobile application.</li>
+              <li class="about-text">Display fare estimates upfront based on the pickup and drop-off locations.</li>
+              <li class="about-text">Offer various types of vehicles to cater to different customer needs.</li>
+        </ul>
+        <a class="about-btn" href="https://play.google.com/store/apps/details?id=com.superready.driver">
+            <img src="assets/images/logo/logo.png" alt="">DRIVER APP
+      </a>
+      <a class="about-btn" href="https://play.google.com/store/apps/details?id=com.superr.ready">
+            <img src="assets/images/logo/logo.png" alt="">COSTUMER APP
+      </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT US SECTION ENDS-->
+
+<!-- FOOTER START -->
+
+     <footer class="container-fluid">
+           <div class="container">
+                 <div class="row">
+                       <div class="footer-logo col-md-4 col-lg-4">
+                             <img src="assets/images/logo/logo.png" alt="">
+                             <h2>SUPER<br><span>READY</span></h2>
+                       </div>
+                       <div class="footer-line">
+                             <div></div>
+                       </div>
+                       <div class="footer-link col-md-4 col-lg-4">
+                             <a href="index.html">HOME</a>
+                        <a href="#">INVEST</a>
+                        <a href="vehicles.html">VEHICLES</a>
+                        <a href="contact.html">CONTACT</a>
+                        <a href="privacy-policy.html">PRIVACY POLICY</a>
+                       </div>
+                       <div class="footer-line">
+                             <div></div>
+                       </div>
+                       <div class="footer-contact col-md-4 col-lg-4">
+                             <h2>CONTACT US</h2>
+                             <a href="tel:+918447661734">+91-8447661734</a>
+                             <a href="mailto:contact@superready.com">contact@superready.in</a>
+                             <div class="social-link">
+                                   <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+                                   <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+                                   <a href=""><i class="fa-brands fa-square-x-twitter"></i></a>
+                                   <a href=""><i class="fa-brands fa-square-whatsapp"></i></a>
+                             </div>
+                       </div>
+                 </div>
+                 <div style="border-top:2px solid white;" class="py-3 px-5 text-center text-light mt-5">
+                 <p><strong>© 2025 SUPER READY</strong> All Rights Reserved </p>
+           </div>
+           </div>
+     </footer>
+
+<!-- FOOTER ENDS-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+      <script src="./js/bootstrap.min.js"></script>
+      <script src="./js/script.js"></script>
+</body>
+</html>

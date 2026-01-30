@@ -1,0 +1,1134 @@
+:root {
+     --black-bg: #000000;
+     --dark-bg: #232626;
+     --light-grey: #7d7d7d;
+     --light-bg: #dcdcdc;
+     --white-bg: #ffffff;
+     --black-text: #04050c;
+     --dark-text: #092436;
+     --white-text: #ffffff;
+}
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+body {
+     font-family: Gilroy;
+     background-color: var(--light-bg);
+}
+
+/* PRELOADER */
+.preloader {
+     position: absolute;
+     width: 100%;
+     height: 100vh;
+     background-color: var(--black-bg);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     z-index: 99999;
+
+}
+
+.preloader h5 {
+     font-size: 5rem;
+     line-height: 4rem;
+     font-weight: 900;
+     font-style: italic;
+     color: var(--white-text);
+     z-index: 999999;
+}
+
+.sticky-btn {
+     position: fixed;
+     bottom: 10px;
+     right: 10px;
+     z-index: 999;
+
+}
+
+.sticky-btn img {
+     width: 70px;
+     position: fixed;
+     bottom: 10px;
+     right: 10px;
+}
+
+/* NAVBAR */
+.navbar {
+     background-color: var(--black-bg);
+     width: 100%;
+     position: fixed;
+     z-index: 999;
+}
+
+nav {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+}
+
+.nav-logo a img {
+     height: 50px;
+}
+
+.nav-link {
+     display: flex;
+     align-items: center;
+}
+
+.nav-link a {
+     text-decoration: none;
+     font-size: 1.1rem;
+     font-weight: 900;
+     margin-left: 20px;
+     color: var(--white-text);
+     cursor: pointer;
+}
+
+.hamburger {
+     display: none;
+}
+
+.default-btn {
+     position: relative;
+     font-size: 20px;
+     font-weight: 800;
+     text-decoration: none;
+     background-color: var(--black-bg);
+     color: var(--white-text);
+     border-radius: 10px;
+     padding: 10px 20px;
+     text-align: left;
+     width: 100%;
+     border: none;
+}
+
+.default-btn::after {
+     content: "SUPER";
+     color: var(--black-text);
+     position: absolute;
+     background-color: var(--white-bg);
+     width: 40%;
+     height: 88%;
+     bottom: 6%;
+     right: 1%;
+     border-radius: 10px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     transition: all .5s ease;
+     font-size: 28px;
+
+}
+
+.default-btn:hover::after {
+     content: "SUPER READY";
+     width: 98%;
+     font-weight: 900;
+}
+
+.default-btn-light {
+     position: relative;
+     font-size: 20px;
+     font-weight: 800;
+     text-decoration: none;
+     background-color: var(--white-bg);
+     color: var(--black-text);
+     border-radius: 10px;
+     padding: 10px 20px;
+     text-align: left;
+     width: 100%;
+     border: none;
+}
+
+.default-btn-light::after {
+     content: "SUPER";
+     color: var(--white-text);
+     position: absolute;
+     background-color: var(--black-bg);
+     width: 40%;
+     height: 88%;
+     bottom: 6%;
+     right: 1%;
+     border-radius: 10px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     transition: all .5s ease;
+     font-size: 28px;
+
+}
+
+.default-btn-light:hover::after {
+     content: "SUPER READY";
+     width: 98%;
+     font-weight: 900;
+     background-color: grey;
+}
+
+/* HERO SECTION */
+.hero-section {
+     background-color: #000000;
+}
+
+.hero-content {
+     text-align: left;
+     padding-top: 150px;
+     animation: slideUp ease-in 1s;
+     animation-delay: 1.4s;
+}
+
+.hero-content h1 {
+     font-size: 1.5rem;
+     font-weight: 900;
+     color: var(--light-grey);
+}
+
+.hero-content h2 {
+     font-size: 3.5rem;
+     line-height: 3.5rem;
+     font-weight: 900;
+     color: var(--white-text);
+     letter-spacing: -2px;
+     text-transform: uppercase;
+}
+
+.hero-content h2 span {
+     color: var(--light-grey);
+}
+
+.hero-content p {
+     color: var(--white-text);
+     font-size: 18px;
+     font-weight: 800;
+     padding-bottom: 40px;
+}
+
+.hero-content a {
+     position: relative;
+     font-size: 22px;
+     font-weight: 600;
+     text-decoration: none;
+     background-color: var(--white-bg);
+     color: var(--dark-text);
+     border-radius: 50px !important;
+     width: 80% !important;
+     display: inline-block;
+}
+
+.hero-content a::after {
+     content: "SUPER";
+     color: var(--white-text);
+     position: absolute;
+     background-color: var(--dark-bg);
+     width: 40%;
+     height: 88%;
+     bottom: 6%;
+     right: 1%;
+     border-radius: 50px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     transition: all .5s ease;
+
+}
+
+.hero-content a:hover::after {
+     content: "SUPER READY";
+     background-color: var(--light-grey);
+     width: 98%;
+     font-weight: 900;
+     overflow: hidden;
+}
+
+.hero-img img {
+     width: 100%;
+     height: 700px;
+     object-fit: cover;
+}
+
+/* BOOKING  SECTION STYLE */
+
+.booking-section {
+     padding-top: 70px;
+     padding-bottom: 50px;
+}
+
+.booking-content h2 {
+     font-size: 50px;
+     font-weight: 900;
+     letter-spacing: -1px;
+}
+
+.booking-content img {
+     width: 100%;
+     margin-top: -100px;
+}
+
+.button-group {
+     text-align: center;
+     margin-bottom: 20px;
+     display: flex;
+     justify-content: space-between;
+     background-color: var(--white-bg);
+     padding: 5px;
+     border-radius: 10px;
+     box-shadow: 0 0 20px #7d7d7da7;
+}
+
+.button-group button {
+     background: var(--white-bg);
+     color: var(--black-text);
+     border: none;
+     font-size: 25px;
+     font-weight: 700;
+     padding: 5px 0px;
+     border-radius: 8px;
+     cursor: pointer;
+     transition: background 0.3s;
+     width: 49%;
+     transition: all .3s ease;
+}
+
+.button-group button:hover {
+     background: var(--dark-bg) !important;
+     color: var(--white-text) !important;
+}
+
+.button-active {
+     background: var(--dark-bg) !important;
+     color: var(--white-text) !important;
+}
+
+form input,
+form select {
+     width: 100%;
+     padding: 10px;
+     margin-bottom: 15px;
+     background: var(--light-bg);
+     border-bottom: 2px solid grey !important;
+     color: black;
+     border: none;
+     font-weight: 600;
+}
+
+form input:focus {
+     outline: none;
+     box-shadow: none;
+}
+
+form select:focus {
+     outline: none;
+     box-shadow: none;
+}
+
+.schedule-fields {
+     display: none;
+     margin-top: 10px;
+     transition: all 0.3s;
+}
+
+.inline-fields {
+     display: flex;
+     gap: 10px;
+}
+
+.inline-fields div {
+     flex: 1;
+}
+
+#submitBtn {
+     background: var(--black-bg);
+     color: white;
+     border: none;
+     font-size: 22px;
+     font-weight: 700;
+     padding: 10px 20px;
+     width: 100%;
+     border-radius: 10px;
+     cursor: pointer;
+     transition: background 0.3s;
+     margin-top: 20px;
+     text-align: left;
+     position: relative;
+
+}
+
+#submitBtn::after {
+     content: "READY?";
+     position: absolute;
+     right: 2%;
+     bottom: 9%;
+     height: 82%;
+     width: 40%;
+     border-radius: 8px;
+     background-color: var(--white-bg);
+     color: var(--black-text);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 30px;
+     transition: all .3s linear;
+
+}
+
+#submitBtn:hover::after {
+     content: "SUPER READY";
+     background-color: var(--light-grey);
+     width: 96%;
+     font-weight: 900;
+     color: var(--white-text);
+}
+
+.confirmation {
+     margin-top: 20px;
+     padding: 20px;
+     background: var(--white-bg);
+     border-radius: 10px;
+     display: none;
+     transition: all 0.3s;
+     box-shadow: 0 0 20px #7d7d7da7;
+}
+
+/* CARS CATEGORY  SECTION STYLE */
+
+.category-buttons-wrapper {
+     overflow-x: auto;
+     white-space: nowrap;
+     margin-bottom: 20px;
+     padding-bottom: 5px;
+}
+
+.category-buttons {
+     display: inline-flex;
+     gap: 10px;
+}
+
+.category-buttons .btn {
+     border-radius: 10px;
+     flex-shrink: 0;
+     font-size: 20px;
+     font-weight: 700;
+     padding: 10px 20px;
+     background-color: var(--dark-bg);
+     color: var(--white-text);
+     transition: all .5s ease;
+}
+
+.btn-active {
+     background-color: var(--white-bg) !important;
+     color: var(--black-text) !important;
+}
+
+.category-buttons-wrapper::-webkit-scrollbar {
+     display: none;
+}
+
+.category-buttons-wrapper {
+     -ms-overflow-style: none;
+     scrollbar-width: none;
+}
+
+#category-heading {
+     font-size: 40px;
+     font-weight: 900;
+     color: var(--light-grey);
+}
+
+.card-custom {
+     background-color: #fff;
+     color: #000;
+     padding: 16px;
+     border-radius: 10px;
+}
+
+.card-custom img {
+     width: 100%;
+     height: 200px;
+     object-fit: contain;
+     border-radius: 10px;
+     margin-bottom: 15px;
+}
+
+.card-custom .divider {
+     border-top: 1px solid #000;
+     opacity: 0.2;
+     margin-bottom: 15px;
+}
+
+.see-more a {
+     font-size: 20px;
+     margin-bottom: 20px;
+}
+
+
+/* BECOME A DRIVER SECTION STYLE*/
+
+
+.driver-section {
+     padding-top: 30px;
+     background-color: var(--black-bg);
+     padding-bottom: 30px;
+     margin-top: 20px;
+}
+
+.driver-content h3 {
+     color: var(--white-text);
+     font-size: 50px;
+     letter-spacing: -2px;
+     font-weight: 900;
+     margin-bottom: 20px;
+}
+
+.driver-content a {
+     color: var(--dark-text);
+     font-size: 20px;
+     font-weight: 900;
+     text-decoration: none;
+     background: var(--light-bg);
+     border: none;
+     font-weight: 800;
+     padding: 10px 20px;
+     width: 100%;
+     display: block;
+     border-radius: 10px;
+     cursor: pointer;
+     transition: background 0.3s;
+     margin-top: 10px;
+     text-align: left;
+     position: relative;
+     box-shadow: 0 0 20px #7d7d7da7;
+}
+
+.driver-content a::after {
+     content: "READY?";
+     position: absolute;
+     right: 2%;
+     bottom: 9%;
+     height: 82%;
+     width: 40%;
+     border-radius: 8px;
+     background-color: var(--dark-bg);
+     color: var(--white-text);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 28px;
+     transition: all .3s linear;
+}
+
+.driver-content a:hover::after {
+     content: "SUPER READY";
+     background-color: var(--light-grey);
+     width: 96%;
+     font-weight: 900;
+     color: var(--white-text);
+}
+
+.driver-content a img {
+     width: 30px;
+     margin-top: -3px;
+     margin-right: 10px;
+
+}
+
+.driver {
+     padding: 10px 0px 10px 10px !important;
+     font-size: 20px !important;
+}
+
+.download-app {
+     margin-bottom: 20px;
+     margin-top: 20px;
+}
+
+.driver-section p {
+     font-size: 18px;
+     color: var(--white-text);
+     letter-spacing: -1px;
+     padding-top: 15px;
+}
+
+.driver-img img {
+     padding-top: 10px;
+     width: 100%;
+
+}
+
+.contact-section {
+     color: #000;
+     padding: 10px 10px;
+}
+
+.form-heading {
+     font-size: 50px;
+     margin-bottom: 20px;
+     font-weight: 900;
+     text-transform: uppercase;
+}
+
+.about-heading {
+     font-size: 40px;
+     margin-bottom: 20px;
+     font-weight: 900;
+     text-transform: uppercase;
+}
+
+.contact-form label {
+     display: block;
+     margin-bottom: 5px;
+     margin-top: 10px;
+     font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+     width: 100%;
+     padding: 10px;
+     border-bottom: 2px solid grey;
+     background-color: transparent;
+     color: #000;
+     font-size: 18px;
+}
+
+.contact-form textarea {
+     border: none;
+     border-bottom: 2px solid gray;
+     margin-bottom: 45px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+     outline: none;
+     box-shadow: none;
+}
+
+.contact-form button {
+     padding: 10px 20px;
+     width: 100%;
+     background-color: #000;
+     color: #fff;
+     border: none;
+     font-weight: 900;
+     margin-bottom: 30px;
+     border-radius: 4px;
+     font-size: 20px;
+     cursor: pointer;
+     text-transform: uppercase;
+     transition: background-color 0.3s ease;
+     box-shadow: 0 0 20px #7d7d7da7;
+}
+
+.contact-form button:hover {
+     background-color: #444;
+}
+
+.about-text {
+     font-size: 16px;
+     font-weight: 700;
+     color: #555;
+     line-height: 1.7;
+}
+
+.about-content ul {
+     padding: 10px;
+}
+
+.about-btn img {
+     width: 40px;
+     margin-left: -10px;
+     margin-right: 10px;
+
+}
+
+.about-btn {
+     color: var(--dark-text);
+     font-size: 20px;
+     font-weight: 900;
+     text-decoration: none;
+     background: var(--white-bg);
+     border: none;
+     font-weight: 800;
+     padding: 10px 20px;
+     width: 100%;
+     display: block;
+     border-radius: 10px;
+     cursor: pointer;
+     transition: background 0.3s;
+     margin-top: 10px;
+     text-align: left;
+     position: relative;
+     box-shadow: 0 0 20px #7d7d7da7;
+}
+
+.about-btn::after {
+     content: "READY?";
+     position: absolute;
+     right: 2%;
+     bottom: 9%;
+     height: 82%;
+     width: 40%;
+     border-radius: 8px;
+     background-color: var(--dark-bg);
+     color: var(--white-text);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 25px;
+     transition: all .3s linear;
+}
+
+.about-btn:hover::after {
+     content: "SUPER READY";
+     background-color: var(--light-grey);
+     width: 96%;
+     font-weight: 900;
+     color: var(--white-text);
+}
+
+.form-success-message {
+     border-radius: 10px;
+     background-color: var(--white-bg);
+     padding: 20px;
+     padding-top: 40px;
+     text-align: center;
+     margin-top: 20px;
+     margin-bottom: 40px;
+}
+
+.form-success-message h2 {
+     font-size: 35px;
+     font-weight: 900;
+     color: var(--dark-text);
+}
+
+.form-success-message p {
+     font-size: 18px;
+     font-weight: 600;
+     color: grey;
+}
+
+footer {
+     background-color: var(--black-bg);
+     padding: 50px 10px 30px 10px;
+}
+
+.footer-line {
+     display: none;
+}
+
+.footer-logo img {
+     width: 150px;
+     margin-bottom: 20px;
+     padding: 5px;
+
+}
+
+.footer-logo h2 {
+     font-size: 70px;
+     font-weight: 900;
+     letter-spacing: -1px;
+     line-height: 65px;
+     color: var(--white-text);
+     font-style: italic;
+}
+
+.footer-logo h2 span {
+     color: var(--light-grey);
+}
+
+.footer-link {
+     display: flex;
+     flex-direction: column;
+     justify-content: space-around;
+     align-items: flex-start;
+     gap: 10px;
+     margin-top: 30px;
+}
+
+.footer-link a {
+     text-decoration: none;
+     cursor: pointer;
+     color: var(--light-grey);
+     font-size: 30px;
+     font-weight: 900;
+}
+
+.footer-contact {
+     display: flex;
+     flex-direction: column;
+     justify-content: space-around;
+     align-items: flex-start;
+     gap: 10px;
+     margin-top: 30px;
+}
+
+.footer-contact h2 {
+     font-size: 40px;
+     font-weight: 900;
+     color: var(--white-bg);
+}
+
+.footer-contact a {
+     text-decoration: none;
+     cursor: pointer;
+     color: var(--light-grey);
+     font-size: 30px;
+     font-weight: 900;
+}
+
+.social-link a i {
+     font-size: 3rem;
+     margin-right: 10px;
+}
+
+.why-invest {
+     padding-top: 80px;
+     padding-bottom: 30px;
+}
+
+.why-invest h2 {
+     font-size: 50px;
+     font-weight: 900;
+     color: var(--black-text);
+     text-transform: uppercase;
+}
+
+.why-invest h2 span {
+     color: var(--light-grey);
+}
+
+.why-invest ul {
+     padding: 8px 15px;
+}
+
+.why-invest ul li {
+     font-size: 18px;
+
+}
+
+.why-invest img {
+     width: 100%;
+     border-radius: 10px;
+     box-shadow: 0 0 20px #7d7d7da7;
+     margin-bottom: 10px;
+
+}
+
+.investment-section {
+     padding-top: 50px;
+}
+
+.estimate-calculator {
+     padding-top: 10px;
+}
+
+.estimate-calculator p {
+     font-size: 180x;
+     font-weight: 600;
+     margin-bottom: 25px;
+}
+
+.estimate-calculator ul {
+     list-style: none;
+     padding: 0px 5px;
+
+}
+
+.estimate-calculator ul li {
+     font-size: 1.1rem;
+     margin: 0.5rem 0;
+     padding: 0.5rem;
+     background-color: #fff;
+     border-left: 4px solid grey;
+}
+
+.estimate-calculator h2 {
+     font-size: 40px;
+     margin-bottom: 20px;
+     font-weight: 900;
+     text-transform: uppercase;
+}
+
+.estimate-calculator label {
+     margin-top: 5px;
+}
+
+.estimate-calculator input,
+select {
+     font-size: 20px;
+     background-color: transparent;
+     border: none;
+     border-bottom: 2px solid grey;
+     padding: 10px;
+     width: 100%;
+}
+
+.estimate-calculator input,
+select:focus {
+     outline: none;
+     box-shadow: none;
+}
+
+.result-box {
+     font-size: 20px;
+     padding: 20px 0px;
+     font-weight: 900;
+     color: var(--light-grey);
+}
+
+.investor-form h2 {
+     font-size: 40px;
+     font-weight: 900;
+     color: var(--black-text);
+     text-transform: uppercase;
+     line-height: 60px;
+     letter-spacing: -2px;
+}
+
+.investor-form button {
+     margin-top: 20px;
+}
+
+.ride-estimate-section {
+     background: #f8f9fa;
+     padding: 40px 0;
+}
+
+.section-title {
+     font-size: 28px;
+     font-weight: 600;
+     margin-bottom: 10px;
+}
+
+.section-subtitle {
+     font-size: 16px;
+     color: #555;
+     margin-bottom: 30px;
+}
+
+.estimate-form .form-label {
+     font-weight: 500;
+}
+
+.calculate-btn {
+     background-color: #dc3545;
+     color: #fff;
+     padding: 10px 30px;
+     font-size: 16px;
+     border-radius: 5px;
+     transition: background-color 0.3s ease;
+}
+
+.calculate-btn:hover {
+     background-color: #bb2d3b;
+}
+
+.estimated-fare {
+     font-size: 20px;
+     color: #212529;
+     font-weight: 600;
+}
+
+.amount-calc {
+     padding-top: 60px;
+}
+
+.amount-calc h2 {
+     font-size: 50px;
+     font-weight: 900;
+
+}
+
+.ride-highlights {
+     list-style: none;
+     padding: 0;
+}
+
+.ride-highlights li {
+     font-size: 1.1rem;
+     margin: 0.5rem 0;
+     padding: 0.5rem;
+     background-color: #fff;
+     border-left: 4px solid grey;
+}
+
+.booking-vehicle-page {
+     padding-top: 80px !important;
+}
+
+.cars-section {
+     padding-bottom: 50px;
+}
+
+.amount-calc-bg img {
+     margin-top: 0;
+     border-radius: 10px;
+     width: 100%;
+     height: 570px;
+     object-fit: cover;
+}
+
+.privacy {
+     padding-top: 30px;
+}
+
+.contact-section1 {
+     padding-top: 50px;
+}
+
+.contact-container h2 {
+     font-size: 50px;
+     font-weight: 900;
+     text-transform: uppercase;
+     margin-bottom: 10px;
+     color: var(--black-text);
+}
+
+.contact-container p {
+     font-size: 18px;
+}
+
+.contact-form form input,
+.contact-form form textarea {
+     width: 100%;
+     padding: 12px;
+     margin-bottom: 15px;
+     border-bottom: 2px solid grey;
+}
+
+.contact-form form button {
+     background-color: var(--black-bg);
+     color: #fff;
+     padding: 12px 20px;
+     border: none;
+     cursor: pointer;
+     border-radius: 10px;
+}
+
+.contact-form form button:hover {
+     background-color: #555;
+}
+
+.contact-info h3 {
+     font-size: 30px;
+     margin-bottom: 15px;
+     text-transform: uppercase;
+     font-weight: 800;
+}
+
+.contact-info p {
+     margin: 10px 0;
+     padding: 10px;
+     font-size: 20px;
+     background-color: var(--white-bg);
+     border-left: 4px solid grey;
+     font-weight: 600;
+}
+
+.contact-info a {
+     text-decoration: none;
+     color: var(--black-text);
+     display: inline-block;
+     width: 100%;
+     margin: 10px 0;
+     padding: 10px;
+     font-size: 20px;
+     background-color: var(--white-bg);
+     border-left: 4px solid grey;
+     font-weight: 600;
+}
+
+.embed-map-responsive iframe {
+     width: 100%;
+     height: 880px;
+
+}
+
+.section-title {
+     text-align: left;
+     margin-bottom: 30px;
+     font-size: 2.3rem;
+     font-weight: bold;
+     padding-top: 30px;
+     font-weight: 900;
+}
+
+.section-title-apply {
+     font-size: 2.3rem;
+     font-weight: 900;
+}
+
+.job-card {
+     background-color: #f9f9f9;
+     padding: 20px;
+     margin-bottom: 20px;
+     border-radius: 10px;
+     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+     transition: transform 0.3s ease;
+}
+
+.job-card:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.job-card h3 {
+     font-size: 1.2rem;
+     margin-bottom: 10px;
+     font-weight: 900;
+     color: #333;
+}
+
+.job-card p {
+     color: #555;
+     font-size: 0.95rem;
+     line-height: 1.4;
+}
+
+.apply-box {
+     background-color: #eef2f5;
+     padding: 25px;
+     border-radius: 10px;
+     margin: 0 auto 40px auto;
+     text-align: center;
+     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.apply-box p {
+     font-size: 1rem;
+     color: #444;
+     margin-bottom: 20px;
+     line-height: 1.6;
+}
+
+.apply-box a {
+     color: #007BFF;
+     text-decoration: underline;
+}
+
+.apply-btn {
+     display: inline-block;
+     padding: 10px 25px;
+     background-color: #007BFF;
+     color: #fff !important;
+     border-radius: 5px;
+     text-decoration: none;
+     font-weight: 500;
+     transition: background 0.3s ease;
+}
+
+.apply-btn:hover {
+     background-color: #0056b3;
+}
+
+.terms h2 {
+     font-size: 40px;
+     font-weight: 900;
+     padding: 20px 0px;
+}
